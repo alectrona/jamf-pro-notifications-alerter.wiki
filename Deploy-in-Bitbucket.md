@@ -15,6 +15,4 @@ Note: Our sample bitbucket-pipelines.yml file assumes you've set API_PASS and SL
 ## Complete the Pipeline
 The sample bitbucket-pipelines.yml file is configured to show you how to get notifications from two Jamf Pro servers. You can modify this for your number of Jamf Pro servers replacing the placeholder variables after the `--url` and `--password` options with the variable names you previously created.
 
-You can then schedule this pipeline to run on your preferred schedule using Bitbucket's guide:
-
-[https://confluence.atlassian.com/bitbucket/scheduled-builds-for-pipelines-933078702.html](https://confluence.atlassian.com/bitbucket/scheduled-builds-for-pipelines-933078702.html)
+You can then schedule this pipeline to run on your preferred schedule using [Bitbucket's guide](https://confluence.atlassian.com/bitbucket/scheduled-builds-for-pipelines-933078702.html).
