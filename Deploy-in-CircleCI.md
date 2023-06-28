@@ -1,4 +1,4 @@
-_Note: Charges may apply when running any Pipeline in CircleCI. 😉_
+_Note: Charges may apply when running any Pipeline in CircleCI._ 😉
 
 ## Configure CircleCI Pipelines
 1. Fork the jamf-pro-notifications-alerter repository to your CircleCI connected source control.
@@ -15,5 +15,4 @@ Note: Our sample config.yml file assumes you've set API_PASS and SLACK_WEBHOOK a
 ## Complete the Project
 The sample config.yml file is configured to show you how to get notifications from two Jamf Pro servers. You can modify this for your number of Jamf Pro servers replacing the placeholder variables after the `--url` and `--password` options with the variable names you previously created.
 
-You can then schedule this pipeline to run on your preferred schedule using CircleCI's guide:
-[https://circleci.com/docs/scheduled-pipelines/](https://circleci.com/docs/scheduled-pipelines/)
+You can then schedule this pipeline to run on your preferred schedule using [CircleCI's guide](https://circleci.com/docs/scheduled-pipelines/).
