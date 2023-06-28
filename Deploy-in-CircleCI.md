@@ -12,6 +12,8 @@ _Note: Charges may apply when running any Pipeline in CircleCI._ 😉
 
 Note: Our sample config.yml file assumes you've set API_PASS and SLACK_WEBHOOK as environmental variables, so you don't need to pass those at the command line.
 
+Reference: [CircleCI - Introduction to environment variables](https://circleci.com/docs/env-vars/#introduction)
+
 ## Complete the Project
 The sample config.yml file is configured to show you how to get notifications from two Jamf Pro servers. You can modify this for your number of Jamf Pro servers replacing the placeholder variables after the `--url` and `--password` options with the variable names you previously created.
 
