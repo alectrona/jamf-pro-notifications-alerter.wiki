@@ -10,7 +10,7 @@ _Note: Charges may apply when running any Pipeline in Bitbucket._ 😉
 2. In the left sidebar, under the "Pipelines" heading, click "Repository variables".
 3. Create variables for any of the Jamf Pro URL(s), API User(s), API Password(s) and Slack webhook(s) you wish to pass as variables. We **highly recommend** securing any API Passwords with the "Secured" checkbox.
 
-Note: Our sample bitbucket-pipelines.yml file assumes you've set API_PASS and SLACK_WEBHOOK as environmental variables, and would not need to pass those at the command line.
+Note: Our sample bitbucket-pipelines.yml file assumes you've set API_PASS and SLACK_WEBHOOK as environmental variables, so you don't need to pass those at the command line.
 
 Reference: [Bitbucket - Variables and Secrets](https://support.atlassian.com/bitbucket-cloud/docs/variables-and-secrets/)
 
