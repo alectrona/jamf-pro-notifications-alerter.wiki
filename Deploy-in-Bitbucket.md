@@ -12,6 +12,8 @@ _Note: Charges may apply when running any Pipeline in Bitbucket._ 😉
 
 Note: Our sample bitbucket-pipelines.yml file assumes you've set API_PASS and SLACK_WEBHOOK as environmental variables, and would not need to pass those at the command line.
 
+Reference: [Bitbucket - Variables and Secrets](https://support.atlassian.com/bitbucket-cloud/docs/variables-and-secrets/)
+
 ## Complete the Pipeline
 The sample bitbucket-pipelines.yml file is configured to show you how to get notifications from two Jamf Pro servers. You can modify this for your number of Jamf Pro servers replacing the placeholder variables after the `--url` and `--password` options with the variable names you previously created.
 
